@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BrainFlip</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>BrainFlip</h1>
+    <p>Create and study flashcards</p>
+  </header>
+
+  <main>
+    <section class="creator">
+      <h2>Create Flashcard</h2>
+      <input type="text" id="question" placeholder="Enter question">
+      <textarea id="answer" placeholder="Enter answer"></textarea>
+      <button onclick="addCard()">Add Flashcard</button>
+    </section>
+
+    <section class="study">
+      <h2>Study Mode</h2>
+      <div class="card" onclick="flipCard()">
+        <div id="cardText">No flashcards yet</div>
+      </div>
+
+      <div class="controls">
+        <button onclick="prevCard()">Previous</button>
+        <button onclick="nextCard()">Next</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
